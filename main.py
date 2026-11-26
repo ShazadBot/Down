@@ -88,9 +88,9 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     await update.effective_message.reply_text(
         "سڵاو! بەخێربێیت بۆ بۆتی دابەزاندنی ShbloodTeam 🔥\n\n"
-        "لینکی ڤیدیۆ یان وێنەی سۆشیال میدیا بنێرە.\n"
+        "لینکی ڤیدیۆ یان سۆشیال میدیا بنێرە.\n"
         "پشتیوانی لە لینکە گشتییە پشتگیریکراوەکان و لینکە ڕاستەوخۆکانی "
-        "ڤیدیۆ/وێنە دەکەین."
+        "ڤیدیۆ دەکەین."
     )
 
 
